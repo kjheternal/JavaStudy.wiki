@@ -1,3 +1,4 @@
+# STS.ini
 -startup<br>
 plugins/org.eclipse.equinox.launcher_1.6.300.v20210813-1054.jar<br>
 --launcher.library<br>
@@ -19,4 +20,9 @@ openFile<br>
 -XX:MaxNewSize=512m<br>
 -XX:+UseG1GC<br>
 --add-modules=ALL-SYSTEM<br>
--Dosgi.module.lock.timeout=10<br>
+-Dosgi.module.lock.timeout=10
+# STS Preferences 설정
+상단 메뉴 Windows -> Preferences <br>
+General -> Show Heap Status 체크 <br>
+STS 하단에 사용 중인 메모리 점유율 상태가 출력 됨 <br>
+쓰레기통 아이콘 클릭 시 메모리 정리
